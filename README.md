@@ -1,24 +1,17 @@
-[Uploading README.md…]()
-## Hi there 👋
 
-<!--
-**G-JAGANATHAN/G-JAGANATHAN** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:# Hi there, I'm Jaganathan G 👋
+# Hi there, I'm Jaganathan G 👋
 
 ### Frontend Developer | B.Tech IT | Junior Fellow at Tamilpreneur
 
 I'm a final-year Information Technology student at SSM Institute of Engineering and Technology (SSMIET), Dindigul, Tamil Nadu, India. I enjoy building responsive, user-friendly web applications and learning through hands-on projects.
-
-[![GitHub](https://img.shields.io/badge/GitHub-G--JAGANATHAN-181717?style=for-the-badge&logo=github)](https://github.com/G-JAGANATHAN)
 
 ## 🚀 About Me
 
 - 🎓 Pursuing B.Tech in Information Technology.
 - 💻 Focused on frontend development with React and TypeScript.
 - 🌱 Exploring UI/UX, design thinking and AI-powered applications.
-- 🤝 Junior Fellow at Tamilpreneur, exploring the startup ecosystem.
-- 🛠️ Currently working on ReelForge, an AI-powered video editing tool.
+- 🤝 Junior Fellow at Tamilpreneur.
+- 🛠️ Currently working on ReelForge and Video to Blog.
 - 🎯 Passionate about practical learning and solving real-world problems.
 
 ## 🛠️ Technical Skills
@@ -46,17 +39,26 @@ I'm a final-year Information Technology student at SSM Institute of Engineering 
 
 | Project | Description |
 | --- | --- |
-| [ReelForge](https://reelforge-1m6.pages.dev) | AI-powered video editing tool (in development). |
+| [ReelForge](https://reelforge-1m6.pages.dev) | AI-powered video editing tool |
 | Video to Blog | React.js |
-| Student Registration App | Registration, validation and student management using React and TypeScript. |
-| Student Management Dashboard | REST API integration and editable student records. |
-| Personal Portfolio | Responsive portfolio using HTML, CSS and Bootstrap. |
-| [React Worksheet](https://github.com/G-JAGANATHAN/React-worksheet) | React hooks, routing and state management exercises. |
+| Student Registration App | React and TypeScript |
+| Student Management Dashboard | REST API integration |
+| Personal Portfolio | HTML, CSS and Bootstrap |
+| [React Worksheet](https://github.com/G-JAGANATHAN/React-worksheet) | React hooks, routing and state management |
 
 ## 💼 Experience
 
-- **Tamilpreneur — Junior Fellow:** Startup ecosystem and entrepreneurship exposure.
-- **MentorBridge — Frontend Development Training:** Practical web development, React, TypeScript and deployment.
+### Tamilpreneur — Junior Fellow
+Startup ecosystem and entrepreneurship exposure.
+
+### MentorBridge — Frontend Development Training
+Practical web development, React, TypeScript and deployment.
+
+## 🎓 Education
+
+**B.Tech – Information Technology**
+
+SSM Institute of Engineering and Technology, Dindigul.
 
 ## 🤝 Let's Connect
 
@@ -64,15 +66,10 @@ I'm a final-year Information Technology student at SSM Institute of Engineering 
 
 ---
 
+<div align="center">
+
 **Learn continuously. Build practically. Improve consistently.**
 
+⭐ Thanks for visiting my profile!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+</div>
