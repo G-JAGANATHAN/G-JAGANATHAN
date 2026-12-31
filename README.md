@@ -1,5 +1,5 @@
 
-# Hi there, I'm Jaganathan G 👋
+                                  # Hi there, I'm Jaganathan G 👋
 
 ### Frontend Developer | B.Tech IT | Junior Fellow at Tamilpreneur
 
